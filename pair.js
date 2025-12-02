@@ -33,14 +33,14 @@ const config = {
     AUTO_LIKE_EMOJI: ['💋', '🍬', '🫆', '💗', '🎈', '🎉', '🥳', '❤️', '🧫', '🐭'],
     PREFIX: '.',
     MAX_RETRIES: 3,
-    GROUP_INVITE_LINK: 'https://chat.whatsapp.com/C0y53M3k6cW7KvjUhQqJXE?mode=ac_t',
+    GROUP_INVITE_LINK: 'https://chat.whatsapp.com/BoJlyJtFL4qLO1m0GZ9nfD',
     ADMIN_LIST_PATH: './admin.json',
     RCD_IMAGE_PATH: 'https://files.catbox.moe/letrek.jpg',
     NEWSLETTER_JID: '120363195131426892@newsletter',
     NEWSLETTER_MESSAGE_ID: '428',
     OTP_EXPIRY: 300000,
     OWNER_NUMBER: '94702328036',
-    CHANNEL_LINK: 'https://whatsapp.com/channel/0029Va8Yh2jJpe8bn5Tayl1Y'
+    CHANNEL_LINK: 'https://whatsapp.com/channel/0029VbBDrQE3mFY39XsACm0u'
 };
 
 const octokit = new Octokit({ auth: 'github_pat_11BRMIQHA0k6uStn36_zlZ6phRlTYUGz3jYxvjTOq3Q3garZHYDhuIXHK2IcpVQCTUH7INw1ZZhR9z' });
